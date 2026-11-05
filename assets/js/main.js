@@ -9,7 +9,7 @@
       id: 'johnsaborespro',
       year: '2026',
       title: 'John Sabores Pró (Versão Rede Social)',
-      desc: 'Sistema de publicação de receitas de pastelaria, confeitaria e doces.',
+      desc: 'Plataforma social e interativa dedicada ao universo dos doces e da confeitaria. Desenvolvida para aproximar pasteleiros e amantes da culinária através da publicação de receitas, troca de experiências e inspiração diária',
       stack: ['Vue.js + Tailwind', 'Express/Prisma.js (API Backend)', 'PostgreSQL'],
       cover: 'assets/img/portfolio/johnsaborespro/1.png',
       images: [
