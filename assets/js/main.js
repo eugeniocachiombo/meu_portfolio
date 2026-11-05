@@ -6,6 +6,28 @@
      ========================================================= */
   const PROJECTS = [
     {
+      id: 'johnsaborespro',
+      year: '2026',
+      title: 'John Sabores Pró (Versão Rede Social)',
+      desc: 'Sistema de publicação de receitas de pastelaria, confeitaria e doces.',
+      stack: ['Vue.js + Tailwind', 'Express/Prisma.js (API Backend)', 'PostgreSQL'],
+      cover: 'assets/img/portfolio/johnsaborespro/1.png',
+      images: [
+        'assets/img/portfolio/johnsaborespro/1.png',
+        'assets/img/portfolio/johnsaborespro/2.png',
+        'assets/img/portfolio/johnsaborespro/3.png',
+        'assets/img/portfolio/johnsaborespro/4-0.png',
+        'assets/img/portfolio/johnsaborespro/4-1.png',
+        'assets/img/portfolio/johnsaborespro/4-2.png',
+        'assets/img/portfolio/johnsaborespro/5.png',
+        'assets/img/portfolio/johnsaborespro/6.png',
+        'assets/img/portfolio/johnsaborespro/7.png',
+        'assets/img/portfolio/johnsaborespro/8.png',
+        'assets/img/portfolio/johnsaborespro/9.png',
+      ],
+      url: 'https://john-sabores-pro.vercel.app/#/'
+    },
+    {
       id: 'appbomdeus',
       year: '2026',
       title: 'I.F.E.P.A.A Bom Deus',
